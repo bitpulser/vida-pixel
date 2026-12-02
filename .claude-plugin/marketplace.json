@@ -1,0 +1,5 @@
+{
+  "name": "vida-pixel",
+  "owner": { "name": "bitpulser" },
+  "plugins": [{ "name": "vida-pixel", "source": "./" }]
+}
