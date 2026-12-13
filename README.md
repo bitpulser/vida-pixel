@@ -21,5 +21,3 @@ Desde una shell:
 ```bash
 claude plugin install vida-pixel --marketplace bitpulser/vida-pixel
 ```
-
-El repositorio es privado: solo se instala en una computadora que pueda leerlo en GitHub y que ya tenga una credencial de git para github.com (una llave SSH, o `gh auth login` y luego `gh auth setup-git`).
