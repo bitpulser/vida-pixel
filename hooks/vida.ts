@@ -31,7 +31,7 @@ import {
 } from 'claude-code/shader'
 
 const CELL = 5 // puntos por célula
-const T = 0.6 // segundos por generación: lento, para que nada parpadee
+const T = 0.62 // segundos por generación: lento, para que nada parpadee
 const RAIN = 5 // cada cuántas generaciones cae una semilla nueva
 
 function hash(x: number, y: number, s: number): number {
