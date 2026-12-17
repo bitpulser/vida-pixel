@@ -29,7 +29,7 @@ const ALT = 'El juego de la vida en pixel art, en blanco, negro y grises: célul
 const BASE: ThemeSetArgs = {
   colors: theme,
   overrideColorScheme: 'dark',
-  backdrop: { scene: 'vida', glass: { blur: 16, tint: '#000000', opacity: 0.6 } },
+  backdrop: { scene: 'vida-2', glass: { blur: 16, tint: '#000000', opacity: 0.6 } },
 }
 
 // Tu mensaje como una célula: esquinas en escalón de píxel, en grises.
